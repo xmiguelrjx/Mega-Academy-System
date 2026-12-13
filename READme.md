@@ -1,6 +1,6 @@
 # 🏋️ Mega Academy — Offline-First Gym Management System
 
-![Version](https://img.shields.io/badge/version-1.0-blue.svg)
+![Version](https://img.shields.io/badge/version-0.0.1-blue.svg)
 ![Institution](https://img.shields.io/badge/Institution-SENAC-004A8D)
 ![Duration](https://img.shields.io/badge/Development%20Time-6%20Months-lightgrey)
 ![Status](https://img.shields.io/badge/Status-Semester%201%20of%203%20(In%20Progress)-yellow)
